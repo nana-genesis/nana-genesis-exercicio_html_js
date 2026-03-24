@@ -19,5 +19,3 @@ Este é um exercício simples que implementa um formulário HTML com validação
 - HTML5
 - CSS3
 - JavaScript (Vanilla)
-
-## Estrutura do projeto
